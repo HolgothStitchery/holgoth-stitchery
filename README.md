@@ -1,6 +1,6 @@
-# Megan Holguin: quilts, clothing, bag sets and crochet
+# Holgoth Stitchery
 
-Website and link hub for Megan Holguin's handmade work.
+Website and link hub for Holgoth Stitchery, the handmade quilts, clothing, bags and crochet of Megan Holguin (Sirenia Holguin).
 
 ## Editing
 - Links to her shops: edit the `LINKS` list near the top of the script in `index.html`.

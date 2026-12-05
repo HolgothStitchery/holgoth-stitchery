@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Megan Holguin</title>
+<title>Holgoth Stitchery</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
@@ -11,6 +11,7 @@
 /* VOICE occasion: a maker's shop and link hub, hushed and moonlit
    IDEA a night-sky quilt: patchwork blocks, running stitches, moon phases
    PICTURE moon-phase quilt strip, then her real galaxy batik quilt and tote
+   BRAND Holgoth Stitchery; collections Holguin Moon Handmade, The Stitching Siren; custom Moon Siren Atelier
    COLOUR deep indigo ground, cobalt and violet patches from her batiks, moon silver ink, turquoise accent
    TYPE Cinzel (engraved, a little gothic) + Figtree
    LAYOUT quilt strip across the top; name left, link stack right; shop grid, sets, about below */
@@ -75,6 +76,7 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--rose);outline-offse
 .photo img{width:100%;height:100%;object-fit:cover}
 .photo svg{position:absolute;inset:0;width:100%;height:100%}
 .photo .soon{position:absolute;left:10px;bottom:10px;background:var(--bg);color:var(--muted);font-size:13px;border-radius:999px;padding:4px 10px}
+.card .kick{font-size:13px;color:var(--rose);font-weight:600;margin-bottom:-6px}
 .card .row{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
 .card .price{white-space:nowrap;font-weight:600}
 .card p{color:var(--muted);font-size:15px}
@@ -97,6 +99,10 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--rose);outline-offse
 .aboutimg{margin:22px 0 0}
 .aboutimg img{border-radius:12px;width:100%;aspect-ratio:5/4;object-fit:cover}
 .aboutimg figcaption{margin-top:8px}
+.meet{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.manatee{width:110px;height:55px;flex:none}
+.fmark{display:grid;gap:4px}
+.fmark .manatee{width:80px;height:40px}
 .steps{display:grid;gap:14px;margin-top:18px}
 .steps div{padding:16px 18px;border-radius:12px;background:var(--patch)}
 .steps b{display:block;margin-bottom:2px}
@@ -116,10 +122,21 @@ footer .links a:hover{color:var(--ink)}
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="mana" viewBox="0 0 200 100">
+<path d="M4 60C4 42 22 36 34 46L44 52L40 62C30 72 6 74 4 60Z" fill="#b4b1d8"/>
+<path d="M40 52C42 28 84 20 122 24C152 27 174 38 178 54C181 66 170 76 150 78C118 82 78 80 58 72C46 67 39 62 40 52Z" fill="#b4b1d8"/>
+<path d="M60 30C84 21 128 20 158 34C140 30 100 28 70 36Z" fill="#e9e6f2" opacity=".6"/>
+<path d="M58 72C80 80 120 82 150 78C170 76 181 66 178 54C176 68 160 72 140 72C110 74 80 72 58 72Z" fill="#373079" opacity=".5"/>
+<ellipse cx="172" cy="60" rx="13" ry="11" fill="#d5d2ee"/>
+<path d="M118 72C114 86 126 94 134 86C138 80 134 74 128 72Z" fill="#8f8bc4"/>
+<circle cx="158" cy="47" r="2.6" fill="#0c0a1f"/>
+<circle cx="176" cy="58" r="1.2" fill="#0c0a1f"/><circle cx="180" cy="62" r="1.2" fill="#0c0a1f"/><circle cx="174" cy="63" r="1.2" fill="#0c0a1f"/>
+<path d="M188 20l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" fill="#35c9df"/><path d="M100 6l1.4 3.6 3.6 1.4-3.6 1.4L100 16l-1.4-3.6L95 11l3.6-1.4z" fill="#e9e6f2"/>
+</symbol></defs></svg>
 
 <nav>
   <div class="wrap">
-    <a class="mark" href="#top"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M17 3a10 10 0 1 0 6 17A9 9 0 0 1 17 3z" fill="#e9e3d6"/><path d="M20 6l.7 1.8 1.8.7-1.8.7L20 11l-.7-1.8-1.8-.7 1.8-.7z" fill="#35c9df"/></svg>Megan Holguin</a>
+    <a class="mark" href="#top"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M17 3a10 10 0 1 0 6 17A9 9 0 0 1 17 3z" fill="#e9e3d6"/><path d="M20 6l.7 1.8 1.8.7-1.8.7L20 11l-.7-1.8-1.8-.7 1.8-.7z" fill="#35c9df"/></svg>Holgoth Stitchery</a>
     <div class="links">
       <a href="#links">Links</a><a href="#shop">Shop</a><a href="#sets">Matching sets</a><a href="#about">About</a><a href="#custom">Custom orders</a>
     </div>
@@ -131,9 +148,9 @@ footer .links a:hover{color:var(--ink)}
     <div class="quilt" id="quilt" role="img" aria-label="A quilted strip of seven patchwork blocks showing the phases of the moon"></div>
     <div class="hero">
       <div>
-        <h1>Megan Holguin</h1>
-        <p class="lede">Handmade quilts, clothes, matching bag sets and crochet, sewn from galaxy prints and jewel-toned batiks in a celestial goth style.</p>
-        <div class="tags"><span>Quilts</span><span>Clothing</span><span>Matching bag sets</span><span>Crochet</span><span>Custom orders</span></div>
+        <h1>Holgoth Stitchery</h1>
+        <p class="lede">Handmade quilts, clothes, matching bag sets and crochet by Megan Holguin, sewn from galaxy prints and jewel-toned batiks in a celestial goth style.</p>
+        <div class="tags"><span>Holguin Moon Handmade quilts</span><span>The Stitching Siren clothing</span><span>Matching bags</span><span>Crochet</span><span>Moon Siren Atelier custom orders</span></div>
         <a class="cta" href="#shop">Browse the shop <span aria-hidden="true">↓</span></a>
         <figure class="heroimg"><img src="images/quilt-bed.jpg" alt="A finished patchwork quilt of cobalt, turquoise, violet and green batik and galaxy squares spread on a bed"><figcaption>Galaxy batik quilt, finished and on the bed</figcaption></figure>
       </div>
@@ -151,7 +168,7 @@ footer .links a:hover{color:var(--ink)}
     <div class="head">
       <div>
         <h2>The shop</h2>
-        <p>Each piece is one of a kind or made in a small run. Tap a piece to see it on the shop where it's listed.</p>
+        <p>Quilts from Holguin Moon Handmade, clothing from The Stitching Siren, plus matching bags and crochet. Each piece is one of a kind or made in a small run. Tap a piece to see it on the shop where it's listed.</p>
       </div>
       <div class="filters" id="filters" role="group" aria-label="Filter by collection"></div>
     </div>
@@ -171,7 +188,7 @@ footer .links a:hover{color:var(--ink)}
         <li><span aria-hidden="true">☾</span><span><b>Crossbody</b> for nights out, with an adjustable strap.</span></li>
         <li><span aria-hidden="true">☾</span><span><b>Zip pouch</b> for makeup, tarot cards or cables.</span></li>
       </ul>
-      <a class="cta" href="#custom">Ask about a custom set</a>
+      <a class="cta" href="#custom">Ask Moon Siren Atelier for a custom set</a>
     </div>
   </div>
 </section>
@@ -179,14 +196,15 @@ footer .links a:hover{color:var(--ink)}
 <section class="band alt" id="about">
   <div class="wrap about">
     <div>
-      <h2>About Megan</h2>
-      <p class="lead">Megan Holguin sews quilts, clothing and bags, and crochets, with one foot in the moonlit, celestial goth corner of fashion.</p>
-      <p style="color:var(--muted)">She pieces galaxy prints and jewel-toned batiks in cobalt, turquoise, violet and green into quilts, then sews bags from the same squares so they match. She also crochets fine lace motifs. New work goes up on her shops first, and behind-the-scenes sewing shows up on TikTok and Instagram.</p>
+      <div class="meet"><h2>Meet Sirenia Holguin</h2><svg class="manatee" viewBox="0 0 200 100" role="img" aria-label="A small manatee swimming among stars"><use href="#mana"/></svg></div>
+      <p class="lead">Sirenia Holguin is the maker name of Megan Holguin, who sews quilts, clothing and bags and crochets, with one foot in the moonlit, celestial goth corner of fashion.</p>
+      <p style="color:var(--muted)">The name comes from her favorite animal. Manatees belong to the order Sirenia, named for the sirens of old sea stories, and a gentle siren of the deep fits a shop full of night-sky fabric. She pieces galaxy prints and jewel-toned batiks in cobalt, turquoise, violet and green into quilts, then sews bags from the same squares so they match. She also crochets fine lace motifs. New work goes up on her shops first, and behind-the-scenes sewing shows up on TikTok and Instagram.</p>
       <figure class="aboutimg"><img src="images/fabric-squares.jpg" alt="A stack of cut fabric squares in galaxy, batik and dotted prints"><figcaption class="note">Squares cut and stacked for the next quilt</figcaption></figure>
       <p class="note" style="margin-top:14px">Draft bio. Megan can rewrite this in her own words.</p>
     </div>
     <div id="custom">
-      <h2>Custom orders</h2>
+      <h2>Moon Siren Atelier</h2>
+      <p style="color:var(--muted);margin-top:10px">Custom orders, made to measure and to your palette.</p>
       <div class="steps">
         <div><b>Send a message</b><span>Reach Megan on Instagram or Etsy with what you have in mind: a quilt size, a garment, or a bag set.</span></div>
         <div><b>Pick the fabric</b><span>Choose from her moon, star and solid dark fabrics, or ask for a palette.</span></div>
@@ -198,7 +216,7 @@ footer .links a:hover{color:var(--ink)}
 
 <footer class="band">
   <div class="wrap">
-    <a class="mark" href="#top" style="margin:0">Megan Holguin</a>
+    <div class="fmark"><a class="mark" href="#top" style="margin:0">Holgoth Stitchery</a><span class="note">Handmade by Megan Holguin, also known as Sirenia Holguin</span><svg class="manatee" viewBox="0 0 200 100" aria-hidden="true"><use href="#mana"/></svg></div>
     <div class="links" id="foot"></div>
   </div>
 </footer>
@@ -212,8 +230,8 @@ footer .links a:hover{color:var(--ink)}
 const LINKS=[
   {name:"Etsy",ic:"E",handle:"Main shop · handle coming",url:"https://www.etsy.com/",main:true},
   {name:"Depop",ic:"D",handle:"Clothing & bags · handle coming",url:"https://www.depop.com/"},
-  {name:"TikTok",ic:"T",handle:"Sewing videos · handle coming",url:"https://www.tiktok.com/"},
-  {name:"Instagram",ic:"I",handle:"New work & custom orders · handle coming",url:"https://www.instagram.com/"},
+  {name:"TikTok",ic:"T",handle:"Sewing videos · @sireniaholguin (suggested)",url:"https://www.tiktok.com/"},
+  {name:"Instagram",ic:"I",handle:"New work & custom orders · @sireniaholguin (suggested)",url:"https://www.instagram.com/"},
   {name:"Poshmark",ic:"P",handle:"Clothing · handle coming",url:"https://poshmark.com/"},
   {name:"Vinted",ic:"V",handle:"Clothing · handle coming",url:"https://www.vinted.com/"},
   {name:"ThredUp",ic:"U",handle:"Closet resale · handle coming",url:"https://www.thredup.com/"}
@@ -272,12 +290,14 @@ const placeholder=(p,i)=>{
   return `<svg viewBox="0 0 200 250" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${dots(30,200,250)}${body}<rect x="8" y="8" width="184" height="234" rx="6" fill="none" stroke="#e9e3d6" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="6 5"/></svg>`;
 };
 
+const COLL={Quilts:"Holguin Moon Handmade",Clothing:"The Stitching Siren","Bag sets":"Matching bags",Crochet:"Crochet"};
 const cats=["All","Quilts","Clothing","Bag sets","Crochet"];
 let cur="All";
 const render=()=>{
-  document.getElementById("filters").innerHTML=cats.map(c=>`<button type="button" data-c="${c}" aria-pressed="${c===cur}">${c}</button>`).join("");
+  document.getElementById("filters").innerHTML=cats.map(c=>`<button type="button" data-c="${c}" aria-pressed="${c===cur}">${c==="All"?"All":COLL[c]}</button>`).join("");
   document.getElementById("grid").innerHTML=PRODUCTS.map((p,i)=>({p,i})).filter(o=>cur==="All"||o.p.cat===cur).map(({p,i})=>`<article class="card">
     <div class="photo">${p.photo?`<img src="${esc(p.photo)}" alt="${esc(p.name)}" loading="lazy">`:placeholder(p,i)}${p.real?"":`<span class="soon">Sample</span>`}</div>
+    <span class="kick">${esc(COLL[p.cat])}</span>
     <div class="row"><h3>${esc(p.name)}</h3><span class="price">${esc(p.price)}</span></div>
     <p>${esc(p.note)}</p>
     <a href="${esc(urlFor(p.shop))}" target="_blank" rel="noopener">View on ${esc(p.shop)} →</a>
