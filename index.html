@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Megan Holguin</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a maker's shop and link hub, hushed and moonlit
+   IDEA a night-sky quilt: patchwork blocks, running stitches, moon phases
+   PICTURE moon-phase quilt strip, then her real galaxy batik quilt and tote
+   COLOUR deep indigo ground, cobalt and violet patches from her batiks, moon silver ink, turquoise accent
+   TYPE Cinzel (engraved, a little gothic) + Figtree
+   LAYOUT quilt strip across the top; name left, link stack right; shop grid, sets, about below */
+:root{color-scheme:dark;--bg:#0c0a1f;--patch:#16133a;--patch2:#211c52;--line:#373079;--ink:#eeecfa;--muted:#b4b1d8;--moon:#e9e6f2;--rose:#35c9df;--rose-ink:#04202a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:Cinzel,Georgia,serif;font-weight:700;line-height:1.05;letter-spacing:-.01em;margin:0;text-wrap:balance}
+h1{font-size:clamp(40px,7vw,76px)}
+h2{font-size:clamp(30px,4.4vw,44px)}
+h3{font-size:19px;letter-spacing:0}
+p{margin:0}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.alt{background:var(--patch)}
+.stitch{border:1.5px dashed color-mix(in srgb,var(--moon) 40%,transparent)}
+.note{color:var(--muted);font-size:14px}
+
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px;padding:12px max(5vw,16px)}
+.mark{display:flex;align-items:center;gap:10px;font-family:Cinzel,Georgia,serif;font-weight:700;font-size:18px;text-decoration:none;margin-right:auto}
+nav .links{display:flex;flex-wrap:wrap;gap:4px 18px}
+nav .links a{text-decoration:none;color:var(--muted);padding:10px 0;font-weight:500}
+nav .links a:hover,nav .links a:focus-visible{color:var(--ink)}
+
+.quilt{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;padding:6px;background:var(--line);border-radius:6px}
+.block{aspect-ratio:1;position:relative;border-radius:3px;overflow:hidden}
+.block svg{position:absolute;inset:0;width:100%;height:100%}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);margin-top:clamp(28px,4vw,48px);align-items:start}
+.hero .lede{font-size:clamp(17px,1.6vw,20px);color:var(--muted);max-width:34em;margin-top:18px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.tags span{border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px;color:var(--muted)}
+.cta{display:inline-flex;align-items:center;gap:10px;margin-top:26px;background:var(--rose);color:var(--rose-ink);font-weight:600;text-decoration:none;border-radius:999px;padding:13px 24px;min-height:48px}
+.cta:hover,.cta:focus-visible{background:#78e0ef}
+
+.heroimg{margin:28px 0 0;position:relative;border-radius:12px;overflow:hidden;aspect-ratio:16/9;background:var(--patch)}
+.heroimg img{width:100%;height:100%;object-fit:cover;object-position:50% 45%}
+.heroimg figcaption{position:absolute;left:10px;bottom:10px;background:var(--bg);color:var(--ink);font-size:13px;border-radius:999px;padding:5px 12px}
+.hub{display:grid;gap:10px}
+.hub h2{font-size:22px;margin-bottom:4px}
+.hub a{display:grid;grid-template-columns:44px minmax(0,1fr) auto;align-items:center;gap:14px;text-decoration:none;background:var(--patch);border:1px solid var(--line);border-radius:14px;padding:10px 16px 10px 10px;min-height:64px;transition:transform .2s,border-color .2s,background .2s}
+.hub a:hover,.hub a:focus-visible{border-color:var(--rose);background:var(--patch2);transform:translateX(4px)}
+.hub .ic{width:44px;height:44px;border-radius:10px;display:grid;place-items:center;background:var(--patch2);font-family:Cinzel,Georgia,serif;font-weight:700;font-size:18px;color:var(--moon)}
+.hub b{display:block;font-weight:600;font-size:17px}
+.hub small{display:block;color:var(--muted);font-size:14px;overflow-wrap:anywhere}
+.hub .go{color:var(--muted);font-size:14px;white-space:nowrap}
+.hub .main{border-color:color-mix(in srgb,var(--rose) 55%,var(--line))}
+.hub .main .ic{background:var(--rose);color:var(--rose-ink)}
+
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px 32px;margin-bottom:28px}
+.head p{color:var(--muted);max-width:36em;margin-top:10px}
+.filters{display:flex;flex-wrap:wrap;gap:8px}
+.filters button{font:inherit;font-weight:500;color:var(--muted);background:transparent;border:1px solid var(--line);border-radius:999px;padding:10px 18px;min-height:44px;cursor:pointer}
+.filters button:hover{color:var(--ink);border-color:var(--muted)}
+.filters button[aria-pressed=true]{background:var(--moon);color:var(--bg);border-color:var(--moon)}
+button:focus-visible,a:focus-visible{outline:2px solid var(--rose);outline-offset:3px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:22px}
+.card{display:flex;flex-direction:column;gap:10px}
+.photo{aspect-ratio:4/5;border-radius:10px;overflow:hidden;position:relative;background:var(--patch2)}
+.photo img{width:100%;height:100%;object-fit:cover}
+.photo svg{position:absolute;inset:0;width:100%;height:100%}
+.photo .soon{position:absolute;left:10px;bottom:10px;background:var(--bg);color:var(--muted);font-size:13px;border-radius:999px;padding:4px 10px}
+.card .row{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+.card .price{white-space:nowrap;font-weight:600}
+.card p{color:var(--muted);font-size:15px}
+.card a{font-weight:600;color:var(--rose);text-decoration:none;font-size:15px;padding:6px 0}
+.card a:hover{text-decoration:underline}
+
+.sets{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.pair{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:14px;align-items:end}
+.pair figure{margin:0;border-radius:12px;overflow:hidden;background:var(--patch)}
+.pair img{width:100%;height:100%;object-fit:cover}
+.pair .big{aspect-ratio:4/5}
+.pair .small{aspect-ratio:4/5;transform:translateY(-28px)}
+.sets ul{margin:20px 0 0;padding:0;list-style:none;display:grid;gap:12px}
+.sets li{display:grid;grid-template-columns:22px minmax(0,1fr);gap:10px;color:var(--muted)}
+.sets li b{color:var(--ink);font-weight:600}
+
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px)}
+.about p+p{margin-top:14px}
+.about .lead{font-size:18px;margin-top:16px}
+.aboutimg{margin:22px 0 0}
+.aboutimg img{border-radius:12px;width:100%;aspect-ratio:5/4;object-fit:cover}
+.aboutimg figcaption{margin-top:8px}
+.steps{display:grid;gap:14px;margin-top:18px}
+.steps div{padding:16px 18px;border-radius:12px;background:var(--patch)}
+.steps b{display:block;margin-bottom:2px}
+.steps span{color:var(--muted);font-size:15px}
+
+footer{border-top:1px solid var(--line)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px 32px;align-items:center}
+footer .links{display:flex;flex-wrap:wrap;gap:6px 18px}
+footer .links a{color:var(--muted);text-decoration:none;padding:8px 0}
+footer .links a:hover{color:var(--ink)}
+
+@keyframes twinkle{0%,100%{opacity:.35}50%{opacity:1}}
+.tw{animation:twinkle 3.5s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){.tw{animation:none}.hub a{transition:none}html{scroll-behavior:auto}}
+@media(max-width:820px){.hero,.sets,.about{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.quilt{grid-template-columns:repeat(5,minmax(0,1fr))}.quilt .block:first-child,.quilt .block:last-child{display:none}nav .links{gap:2px 14px;font-size:15px}.mark{font-size:16px}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="mark" href="#top"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M17 3a10 10 0 1 0 6 17A9 9 0 0 1 17 3z" fill="#e9e3d6"/><path d="M20 6l.7 1.8 1.8.7-1.8.7L20 11l-.7-1.8-1.8-.7 1.8-.7z" fill="#35c9df"/></svg>Megan Holguin</a>
+    <div class="links">
+      <a href="#links">Links</a><a href="#shop">Shop</a><a href="#sets">Matching sets</a><a href="#about">About</a><a href="#custom">Custom orders</a>
+    </div>
+  </div>
+</nav>
+
+<header class="band" id="top">
+  <div class="wrap">
+    <div class="quilt" id="quilt" role="img" aria-label="A quilted strip of seven patchwork blocks showing the phases of the moon"></div>
+    <div class="hero">
+      <div>
+        <h1>Megan Holguin</h1>
+        <p class="lede">Handmade quilts, clothes, matching bag sets and crochet, sewn from galaxy prints and jewel-toned batiks in a celestial goth style.</p>
+        <div class="tags"><span>Quilts</span><span>Clothing</span><span>Matching bag sets</span><span>Crochet</span><span>Custom orders</span></div>
+        <a class="cta" href="#shop">Browse the shop <span aria-hidden="true">↓</span></a>
+        <figure class="heroimg"><img src="images/quilt-bed.jpg" alt="A finished patchwork quilt of cobalt, turquoise, violet and green batik and galaxy squares spread on a bed"><figcaption>Galaxy batik quilt, finished and on the bed</figcaption></figure>
+      </div>
+      <div class="hub" id="links">
+        <h2>Find me everywhere</h2>
+        <div class="hub" id="hub"></div>
+        <p class="note">Shop handles are placeholders until Megan's real profiles are added.</p>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="band alt" id="shop">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <h2>The shop</h2>
+        <p>Each piece is one of a kind or made in a small run. Tap a piece to see it on the shop where it's listed.</p>
+      </div>
+      <div class="filters" id="filters" role="group" aria-label="Filter by collection"></div>
+    </div>
+    <div class="grid" id="grid"></div>
+    <p class="note" style="margin-top:22px">The first three are Megan's real work. Pieces marked Sample are stand-ins until more photos come in.</p>
+  </div>
+</section>
+
+<section class="band" id="sets">
+  <div class="wrap sets">
+    <div class="pair"><figure class="big"><img src="images/quilt-detail.jpg" alt="Close-up of the quilt's batik and galaxy squares"></figure><figure class="small"><img src="images/tote-held.jpg" alt="The matching patchwork tote, cut from the same fabrics as the quilt"></figure></div>
+    <div>
+      <h2>Quilts and bags that match</h2>
+      <p class="lede" style="color:var(--muted);margin-top:16px;font-size:18px">Megan sews her bags from the same fabric squares as her quilts. This tote was pieced from the galaxy and batik prints in the quilt beside it, so the two belong together.</p>
+      <ul>
+        <li><span aria-hidden="true">☾</span><span><b>Tote</b> pieced from patchwork squares, lined in black, with stitched-down straps.</span></li>
+        <li><span aria-hidden="true">☾</span><span><b>Crossbody</b> for nights out, with an adjustable strap.</span></li>
+        <li><span aria-hidden="true">☾</span><span><b>Zip pouch</b> for makeup, tarot cards or cables.</span></li>
+      </ul>
+      <a class="cta" href="#custom">Ask about a custom set</a>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="about">
+  <div class="wrap about">
+    <div>
+      <h2>About Megan</h2>
+      <p class="lead">Megan Holguin sews quilts, clothing and bags, and crochets, with one foot in the moonlit, celestial goth corner of fashion.</p>
+      <p style="color:var(--muted)">She pieces galaxy prints and jewel-toned batiks in cobalt, turquoise, violet and green into quilts, then sews bags from the same squares so they match. She also crochets fine lace motifs. New work goes up on her shops first, and behind-the-scenes sewing shows up on TikTok and Instagram.</p>
+      <figure class="aboutimg"><img src="images/fabric-squares.jpg" alt="A stack of cut fabric squares in galaxy, batik and dotted prints"><figcaption class="note">Squares cut and stacked for the next quilt</figcaption></figure>
+      <p class="note" style="margin-top:14px">Draft bio. Megan can rewrite this in her own words.</p>
+    </div>
+    <div id="custom">
+      <h2>Custom orders</h2>
+      <div class="steps">
+        <div><b>Send a message</b><span>Reach Megan on Instagram or Etsy with what you have in mind: a quilt size, a garment, or a bag set.</span></div>
+        <div><b>Pick the fabric</b><span>Choose from her moon, star and solid dark fabrics, or ask for a palette.</span></div>
+        <div><b>She sews it</b><span>Megan confirms the price and timing, then makes it and ships it to you.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="band">
+  <div class="wrap">
+    <a class="mark" href="#top" style="margin:0">Megan Holguin</a>
+    <div class="links" id="foot"></div>
+  </div>
+</footer>
+
+<script>
+{
+/* ============ EDIT HERE ============
+   LINKS: replace each url (and handle) with Megan's real profile.
+   PRODUCTS: to add a real photo, put the image in the images/ folder
+   and set photo:"images/your-file.jpg". Leave photo empty to show the starry placeholder. */
+const LINKS=[
+  {name:"Etsy",ic:"E",handle:"Main shop · handle coming",url:"https://www.etsy.com/",main:true},
+  {name:"Depop",ic:"D",handle:"Clothing & bags · handle coming",url:"https://www.depop.com/"},
+  {name:"TikTok",ic:"T",handle:"Sewing videos · handle coming",url:"https://www.tiktok.com/"},
+  {name:"Instagram",ic:"I",handle:"New work & custom orders · handle coming",url:"https://www.instagram.com/"},
+  {name:"Poshmark",ic:"P",handle:"Clothing · handle coming",url:"https://poshmark.com/"},
+  {name:"Vinted",ic:"V",handle:"Clothing · handle coming",url:"https://www.vinted.com/"},
+  {name:"ThredUp",ic:"U",handle:"Closet resale · handle coming",url:"https://www.thredup.com/"}
+];
+const PRODUCTS=[
+  {cat:"Quilts",name:"Galaxy Batik Quilt",note:"Patchwork of galaxy prints and batiks in cobalt, turquoise, violet and green. Bed size.",price:"Ask",shop:"Etsy",photo:"images/quilt-detail.jpg",real:true},
+  {cat:"Bag sets",name:"Galaxy Patchwork Tote",note:"Cut from the same squares as the quilt. Lined, with quilted straps.",price:"Ask",shop:"Etsy",photo:"images/tote-stand.jpg",real:true},
+  {cat:"Crochet",name:"Lace Motif",note:"Fine cotton crochet, a work in progress on the hook.",price:"Soon",shop:"Instagram",photo:"images/crochet-motif.jpg",real:true},
+  {cat:"Clothing",name:"Crescent Patchwork Jacket",note:"Cropped jacket with a quilted crescent back panel.",price:"$120",shop:"Depop",photo:"",art:"crescent"},
+  {cat:"Clothing",name:"Star Field Skirt",note:"Midi skirt in starry fabric with a dark lining.",price:"$68",shop:"Depop",photo:"",art:"stars"},
+  {cat:"Bag sets",name:"Crossbody and Pouch",note:"A smaller pair to match a quilt or tote.",price:"$70",shop:"Depop",photo:"",art:"moons"},
+  {cat:"Quilts",name:"Small Altar Quilt",note:"A little wall or table quilt with a full moon.",price:"$60",shop:"Etsy",photo:"",art:"checker"},
+  {cat:"Crochet",name:"Crochet Star Collar",note:"Lace collar in silver thread.",price:"$35",shop:"Depop",photo:"",art:"stars"}
+];
+/* =================================== */
+
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const urlFor=n=>(LINKS.find(l=>l.name===n)||LINKS[0]).url;
+let seed=7;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
+
+const star=(x,y,r,fill,cls="")=>`<path class="${cls}" d="M${x} ${y-r}L${x+r*.28} ${y-r*.28}L${x+r} ${y}L${x+r*.28} ${y+r*.28}L${x} ${y+r}L${x-r*.28} ${y+r*.28}L${x-r} ${y}L${x-r*.28} ${y-r*.28}Z" fill="${fill}"/>`;
+const dots=(n,w,h)=>Array.from({length:n},()=>`<circle cx="${(rnd()*w).toFixed(1)}" cy="${(rnd()*h).toFixed(1)}" r="${(rnd()*1.3+.4).toFixed(1)}" fill="#e9e3d6" opacity="${(rnd()*.5+.3).toFixed(2)}"/>`).join("");
+
+/* moon: k = shadow offset as a share of radius; 0 = no shadow (full) */
+const moon=(id,cx,cy,r,k)=>{
+  const sh=k?`<circle cx="${cx+k*r}" cy="${cy-r*.08}" r="${r*1.02}" fill="#000"/>`:"";
+  return `<defs><mask id="m${id}"><rect width="200" height="200" fill="#000"/><circle cx="${cx}" cy="${cy}" r="${r}" fill="#fff"/>${sh}</mask><radialGradient id="g${id}" cx=".38" cy=".35" r=".75"><stop offset="0" stop-color="#fbf7ee"/><stop offset="1" stop-color="#cfc5b4"/></radialGradient></defs>
+  <circle cx="${cx}" cy="${cy}" r="${r}" fill="#2a2466"/>
+  <circle cx="${cx}" cy="${cy}" r="${r}" fill="url(#g${id})" mask="url(#m${id})"/>`;
+};
+
+/* quilt strip */
+const phases=[-.55,-1.05,-1.6,0,1.6,1.05,.55];
+const fabrics=["#1d2c8a","#3a2280","#0e5466","#241a5c","#12503c","#3a2280","#1d2c8a"];
+document.getElementById("quilt").innerHTML=phases.map((k,i)=>{
+  seed=11+i*31;
+  const pat=i%2?`<path d="M0 100L100 0L200 100L100 200Z" fill="#ffffff" opacity=".035"/>`:`<path d="M0 0H100V100H0ZM100 100H200V200H100Z" fill="#ffffff" opacity=".035"/>`;
+  return `<div class="block" style="background:${fabrics[i]}"><svg viewBox="0 0 200 200" aria-hidden="true">${pat}${dots(14,200,200)}
+  ${moon("q"+i,100,100,k?46:54,k)}
+  ${k?"":`<circle cx="100" cy="100" r="68" fill="none" stroke="#35c9df" stroke-width="2" stroke-dasharray="6 6"/>`}
+  ${star(32,36,9,"#e9e3d6","tw")}${star(168,162,6,"#35c9df")}
+  <rect x="9" y="9" width="182" height="182" rx="4" fill="none" stroke="#e9e3d6" stroke-opacity=".45" stroke-width="2" stroke-dasharray="7 6"/></svg></div>`;
+}).join("");
+
+/* link hub + footer */
+document.getElementById("hub").innerHTML=LINKS.map(l=>`<a href="${esc(l.url)}" target="_blank" rel="noopener" class="${l.main?"main":""}"><span class="ic" aria-hidden="true">${esc(l.ic)}</span><span><b>${esc(l.name)}</b><small>${esc(l.handle)}</small></span><span class="go">Visit <span aria-hidden="true">→</span></span></a>`).join("");
+document.getElementById("foot").innerHTML=LINKS.map(l=>`<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.name)}</a>`).join("");
+
+/* placeholder fabric art for product photos */
+const placeholder=(p,i)=>{
+  seed=101+i*17;let body="";
+  if(p.art==="moons")body=[0,1,2].map(r=>[0,1,2].map(c=>moon(`p${i}${r}${c}`,40+c*60,60+r*80+(c%2)*30,18,[0,-1,1.2][(r+c)%3])).join("")).join("");
+  else if(p.art==="stars")body=Array.from({length:14},()=>star(rnd()*200,rnd()*250,rnd()*7+3,rnd()>.75?"#35c9df":"#e9e3d6")).join("")+`<path d="M40 70L90 110L130 90L165 150" stroke="#e9e3d6" stroke-opacity=".5" stroke-dasharray="3 4" fill="none"/>`;
+  else if(p.art==="crescent")body=moon(`c${i}`,100,118,62,-.6)+star(150,60,10,"#35c9df")+star(46,200,7,"#e9e3d6");
+  else body=[0,1,2,3,4].map(r=>[0,1,2,3].map(c=>(r+c)%2?`<rect x="${c*50}" y="${r*50}" width="50" height="50" fill="#2a3a9e"/>`:star(c*50+25,r*50+25,8,"#e9e3d6")).join("")).join("");
+  return `<svg viewBox="0 0 200 250" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${dots(30,200,250)}${body}<rect x="8" y="8" width="184" height="234" rx="6" fill="none" stroke="#e9e3d6" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="6 5"/></svg>`;
+};
+
+const cats=["All","Quilts","Clothing","Bag sets","Crochet"];
+let cur="All";
+const render=()=>{
+  document.getElementById("filters").innerHTML=cats.map(c=>`<button type="button" data-c="${c}" aria-pressed="${c===cur}">${c}</button>`).join("");
+  document.getElementById("grid").innerHTML=PRODUCTS.map((p,i)=>({p,i})).filter(o=>cur==="All"||o.p.cat===cur).map(({p,i})=>`<article class="card">
+    <div class="photo">${p.photo?`<img src="${esc(p.photo)}" alt="${esc(p.name)}" loading="lazy">`:placeholder(p,i)}${p.real?"":`<span class="soon">Sample</span>`}</div>
+    <div class="row"><h3>${esc(p.name)}</h3><span class="price">${esc(p.price)}</span></div>
+    <p>${esc(p.note)}</p>
+    <a href="${esc(urlFor(p.shop))}" target="_blank" rel="noopener">View on ${esc(p.shop)} →</a>
+  </article>`).join("");
+};
+document.getElementById("filters").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;cur=b.dataset.c;render();});
+render();
+
+}
+</script>
+</body>
+</html>
