@@ -101,9 +101,11 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--rose);outline-offse
 .aboutimg img{border-radius:12px;width:100%;aspect-ratio:5/4;object-fit:cover}
 .aboutimg figcaption{margin-top:8px}
 .meet{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
-.manatee{width:110px;height:55px;flex:none}
 .fmark{display:grid;gap:4px}
-.fmark .manatee{width:80px;height:40px}
+.scene{margin:0;position:relative;border-radius:12px;overflow:hidden;background:#000;border:1px solid var(--line)}
+.scene img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.scene figcaption{padding:14px 18px;background:#07060f;color:var(--muted);font-size:15px}
+.scene figcaption b{color:var(--ink);font-family:Cinzel,Georgia,serif;font-size:18px;display:block;margin-bottom:2px}
 .steps{display:grid;gap:14px;margin-top:18px}
 .steps div{padding:16px 18px;border-radius:12px;background:var(--patch)}
 .steps b{display:block;margin-bottom:2px}
@@ -123,17 +125,6 @@ footer .links a:hover{color:var(--ink)}
 </style>
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="mana" viewBox="0 0 200 100">
-<path d="M4 60C4 42 22 36 34 46L44 52L40 62C30 72 6 74 4 60Z" fill="#b4b1d8"/>
-<path d="M40 52C42 28 84 20 122 24C152 27 174 38 178 54C181 66 170 76 150 78C118 82 78 80 58 72C46 67 39 62 40 52Z" fill="#b4b1d8"/>
-<path d="M60 30C84 21 128 20 158 34C140 30 100 28 70 36Z" fill="#e9e6f2" opacity=".6"/>
-<path d="M58 72C80 80 120 82 150 78C170 76 181 66 178 54C176 68 160 72 140 72C110 74 80 72 58 72Z" fill="#373079" opacity=".5"/>
-<ellipse cx="172" cy="60" rx="13" ry="11" fill="#d5d2ee"/>
-<path d="M118 72C114 86 126 94 134 86C138 80 134 74 128 72Z" fill="#8f8bc4"/>
-<circle cx="158" cy="47" r="2.6" fill="#0c0a1f"/>
-<circle cx="176" cy="58" r="1.2" fill="#0c0a1f"/><circle cx="180" cy="62" r="1.2" fill="#0c0a1f"/><circle cx="174" cy="63" r="1.2" fill="#0c0a1f"/>
-<path d="M188 20l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" fill="#35c9df"/><path d="M100 6l1.4 3.6 3.6 1.4-3.6 1.4L100 16l-1.4-3.6L95 11l3.6-1.4z" fill="#e9e6f2"/>
-</symbol></defs></svg>
 
 <nav>
   <div class="wrap">
@@ -194,10 +185,16 @@ footer .links a:hover{color:var(--ink)}
   </div>
 </section>
 
+<section class="band" id="siren" style="padding-top:0">
+  <div class="wrap">
+    <figure class="scene"><img src="images/lighthouse-manatee.jpg" alt="Black and white engraving of a gothic lighthouse under a crescent moon and stars. A woman in the lantern room stitches a long lace thread that trails down the tower, while a manatee rises from the sea below to watch." loading="lazy"><figcaption><b>The siren in the lighthouse</b>She stitches by starlight, and the manatee comes up to watch.</figcaption></figure>
+  </div>
+</section>
+
 <section class="band alt" id="about">
   <div class="wrap about">
     <div>
-      <div class="meet"><h2>Meet Sirenia Holguin</h2><svg class="manatee" viewBox="0 0 200 100" role="img" aria-label="A small manatee swimming among stars"><use href="#mana"/></svg></div>
+      <div class="meet"><h2>Meet Sirenia Holguin</h2></div>
       <p class="lead">Sirenia Holguin is the maker name of Megan Holguin, who sews quilts, clothing and bags and crochets, with one foot in the moonlit, celestial goth corner of fashion.</p>
       <p style="color:var(--muted)">The name comes from her favorite animal. Manatees belong to the order Sirenia, named for the sirens of old sea stories, and a gentle siren of the deep fits a shop full of night-sky fabric. She pieces galaxy prints and jewel-toned batiks in cobalt, turquoise, violet and green into quilts, then sews bags from the same squares so they match. She also crochets fine lace motifs. New work goes up on her shops first, and behind-the-scenes sewing shows up on TikTok and Instagram.</p>
       <figure class="aboutimg"><img src="images/fabric-squares.jpg" alt="A stack of cut fabric squares in galaxy, batik and dotted prints"><figcaption class="note">Squares cut and stacked for the next quilt</figcaption></figure>
@@ -217,7 +214,7 @@ footer .links a:hover{color:var(--ink)}
 
 <footer class="band">
   <div class="wrap">
-    <div class="fmark"><a class="mark" href="#top" style="margin:0">Holgoth Stitchery</a><span class="note">Handmade by Megan Holguin, also known as Sirenia Holguin</span><svg class="manatee" viewBox="0 0 200 100" aria-hidden="true"><use href="#mana"/></svg></div>
+    <div class="fmark"><a class="mark" href="#top" style="margin:0">Holgoth Stitchery</a><span class="note">Handmade by Megan Holguin, also known as Sirenia Holguin</span></div>
     <div class="links" id="foot"></div>
   </div>
 </footer>
