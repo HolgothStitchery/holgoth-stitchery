@@ -141,8 +141,8 @@ footer .links a:hover{color:var(--ink)}
     <div class="hero">
       <div>
         <h1>Holgoth Stitchery</h1>
-        <p class="lede">Handmade quilts, clothes, matching bag sets and crochet by Megan Holguin, sewn from galaxy prints and jewel-toned batiks in a celestial goth style.</p>
-        <div class="tags"><span>Holguin Moon Handmade quilts</span><span>The Stitching Siren clothing</span><span>Matching bags</span><span>Crochet</span><span>Moon Siren Atelier custom orders</span></div>
+        <p class="lede">Handmade quilts, clothes, shibori-dyed shirts, matching bag sets and crochet by Megan Holguin, sewn from galaxy prints and jewel-toned batiks in a celestial goth style.</p>
+        <div class="tags"><span>Holguin Moon Handmade quilts</span><span>The Stitching Siren clothing</span><span>Matching bags</span><span>Shibori-dyed shirts</span><span>Crochet</span><span>Moon Siren Atelier custom orders</span></div>
         <a class="cta" href="#shop">Browse the shop <span aria-hidden="true">↓</span></a>
         <figure class="heroimg"><img src="images/quilt-bed.jpg" alt="A finished patchwork quilt of cobalt, turquoise, violet and green batik and galaxy squares spread on a bed"><figcaption>Galaxy batik quilt, finished and on the bed</figcaption></figure>
       </div>
@@ -160,7 +160,7 @@ footer .links a:hover{color:var(--ink)}
     <div class="head">
       <div>
         <h2>The shop</h2>
-        <p>Quilts from Holguin Moon Handmade, clothing from The Stitching Siren, plus matching bags and crochet. Each piece is one of a kind or made in a small run. Tap a piece to see it on the shop where it's listed.</p>
+        <p>Quilts from Holguin Moon Handmade, clothing from The Stitching Siren, plus shibori-dyed shirts, matching bags and crochet. Each piece is one of a kind or made in a small run. Tap a piece to see it on the shop where it's listed.</p>
       </div>
       <div class="filters" id="filters" role="group" aria-label="Filter by collection"></div>
     </div>
@@ -196,7 +196,7 @@ footer .links a:hover{color:var(--ink)}
     <div>
       <div class="meet"><h2>Meet Sirenia Holguin</h2></div>
       <p class="lead">Sirenia Holguin is the maker name of Megan Holguin, who sews quilts, clothing and bags and crochets, with one foot in the moonlit, celestial goth corner of fashion.</p>
-      <p style="color:var(--muted)">The name comes from her favorite animal. Manatees belong to the order Sirenia, named for the sirens of old sea stories, and a gentle siren of the deep fits a shop full of night-sky fabric. She pieces galaxy prints and jewel-toned batiks in cobalt, turquoise, violet and green into quilts, then sews bags from the same squares so they match. She also crochets fine lace motifs. New work goes up on her shops first, and behind-the-scenes sewing shows up on TikTok and Instagram.</p>
+      <p style="color:var(--muted)">The name comes from her favorite animal. Manatees belong to the order Sirenia, named for the sirens of old sea stories, and a gentle siren of the deep fits a shop full of night-sky fabric. She pieces galaxy prints and jewel-toned batiks in cobalt, turquoise, violet and green into quilts, then sews bags from the same squares so they match. She dyes shirts by hand with shibori, the Japanese way of folding, binding and stitching cloth before it goes in the dye so the pattern appears when it is opened up. She also crochets fine lace motifs. New work goes up on her shops first, and behind-the-scenes sewing shows up on TikTok and Instagram.</p>
       <figure class="aboutimg"><img src="images/fabric-squares.jpg" alt="A stack of cut fabric squares in galaxy, batik and dotted prints"><figcaption class="note">Squares cut and stacked for the next quilt</figcaption></figure>
       <p class="note" style="margin-top:14px">Draft bio. Megan can rewrite this in her own words.</p>
     </div>
@@ -238,6 +238,8 @@ const PRODUCTS=[
   {cat:"Quilts",name:"Galaxy Batik Quilt",note:"Patchwork of galaxy prints and batiks in cobalt, turquoise, violet and green. Bed size.",price:"Ask",shop:"Etsy",photo:"images/quilt-detail.jpg",real:true},
   {cat:"Bag sets",name:"Galaxy Patchwork Tote",note:"Cut from the same squares as the quilt. Lined, with quilted straps.",price:"Ask",shop:"Etsy",photo:"images/tote-stand.jpg",real:true},
   {cat:"Crochet",name:"Lace Motif",note:"Fine cotton crochet, a work in progress on the hook.",price:"Soon",shop:"Instagram",photo:"images/crochet-motif.jpg",real:true},
+  {cat:"Shibori",name:"Indigo Ring Tee",note:"Bound-ring shibori in deep indigo, each ring a little moon.",price:"$38",shop:"Depop",photo:"",art:"shibori"},
+  {cat:"Shibori",name:"Folded Star Shirt",note:"Fold-and-clamp shibori with a repeating starburst grid.",price:"$42",shop:"Etsy",photo:"",art:"shibori2"},
   {cat:"Clothing",name:"Crescent Patchwork Jacket",note:"Cropped jacket with a quilted crescent back panel.",price:"$120",shop:"Depop",photo:"",art:"crescent"},
   {cat:"Clothing",name:"Star Field Skirt",note:"Midi skirt in starry fabric with a dark lining.",price:"$68",shop:"Depop",photo:"",art:"stars"},
   {cat:"Bag sets",name:"Crossbody and Pouch",note:"A smaller pair to match a quilt or tote.",price:"$70",shop:"Depop",photo:"",art:"moons"},
@@ -283,13 +285,15 @@ const placeholder=(p,i)=>{
   seed=101+i*17;let body="";
   if(p.art==="moons")body=[0,1,2].map(r=>[0,1,2].map(c=>moon(`p${i}${r}${c}`,40+c*60,60+r*80+(c%2)*30,18,[0,-1,1.2][(r+c)%3])).join("")).join("");
   else if(p.art==="stars")body=Array.from({length:14},()=>star(rnd()*200,rnd()*250,rnd()*7+3,rnd()>.75?"#35c9df":"#e9e3d6")).join("")+`<path d="M40 70L90 110L130 90L165 150" stroke="#e9e3d6" stroke-opacity=".5" stroke-dasharray="3 4" fill="none"/>`;
+  else if(p.art==="shibori")body=`<rect width="200" height="250" fill="#1b2a8f"/>`+Array.from({length:7},()=>{const x=rnd()*160+20,y=rnd()*210+20,r=rnd()*18+14;return [1,.66,.36].map((k,j)=>`<circle cx="${x.toFixed(0)}" cy="${y.toFixed(0)}" r="${(r*k).toFixed(1)}" fill="none" stroke="#e9e6f2" stroke-opacity="${.85-j*.2}" stroke-width="${3-j*.6}" stroke-dasharray="${5+j} ${3+j}"/>`).join("")}).join("");
+  else if(p.art==="shibori2")body=`<rect width="200" height="250" fill="#16236f"/>`+[0,1,2,3,4].map(r=>[0,1,2,3].map(c=>{const x=c*50+25,y=r*50+25;return `<path d="M${x-22} ${y}L${x} ${y-22}L${x+22} ${y}L${x} ${y+22}Z" fill="none" stroke="#e9e6f2" stroke-opacity=".7" stroke-width="2.5" stroke-dasharray="4 3"/><path d="M${x-10} ${y}L${x} ${y-10}L${x+10} ${y}L${x} ${y+10}Z" fill="#e9e6f2" opacity=".55"/>`}).join("")).join("");
   else if(p.art==="crescent")body=moon(`c${i}`,100,118,62,-.6)+star(150,60,10,"#35c9df")+star(46,200,7,"#e9e3d6");
   else body=[0,1,2,3,4].map(r=>[0,1,2,3].map(c=>(r+c)%2?`<rect x="${c*50}" y="${r*50}" width="50" height="50" fill="#2a3a9e"/>`:star(c*50+25,r*50+25,8,"#e9e3d6")).join("")).join("");
   return `<svg viewBox="0 0 200 250" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${dots(30,200,250)}${body}<rect x="8" y="8" width="184" height="234" rx="6" fill="none" stroke="#e9e3d6" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="6 5"/></svg>`;
 };
 
-const COLL={Quilts:"Holguin Moon Handmade",Clothing:"The Stitching Siren","Bag sets":"Matching bags",Crochet:"Crochet"};
-const cats=["All","Quilts","Clothing","Bag sets","Crochet"];
+const COLL={Quilts:"Holguin Moon Handmade",Clothing:"The Stitching Siren","Bag sets":"Matching bags",Shibori:"Shibori dye",Crochet:"Crochet"};
+const cats=["All","Quilts","Clothing","Shibori","Bag sets","Crochet"];
 let cur="All";
 const render=()=>{
   document.getElementById("filters").innerHTML=cats.map(c=>`<button type="button" data-c="${c}" aria-pressed="${c===cur}">${c==="All"?"All":COLL[c]}</button>`).join("");
