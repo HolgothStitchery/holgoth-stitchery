@@ -1,6 +1,6 @@
-# Holgoth Stitchery
+# Under Her Hem
 
-Website and link hub for Holgoth Stitchery, the handmade quilts, clothing, bags and crochet of Megan Holguin (Sirenia Holguin).
+Website and link hub for Under Her Hem, the handmade quilts, clothing, bags and crochet of Megan Holguin (Sirenia Holguin).
 
 ## Editing
 - Links to her shops: edit the `LINKS` list near the top of the script in `index.html`.
